@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-01",
-  "generated_at": "2026-12-01T22:36:00Z",
+  "as_of": "2026-12-02",
+  "generated_at": "2026-12-02T22:36:36Z",
   "horizons": [
     5,
     21,
@@ -8,7 +8,7 @@
   ],
   "range": {
     "start": "1998-12-22",
-    "end": "2026-12-01"
+    "end": "2026-12-02"
   },
   "hmm": {
     "5": [
@@ -24,7 +24,7 @@
         "mean": 0.44,
         "median": 0.59,
         "hit_rate": 59.9,
-        "n": 832
+        "n": 833
       },
       {
         "regime": "Risk-Off",
@@ -47,7 +47,7 @@
         "mean": 0.23,
         "median": 0.95,
         "hit_rate": 60.7,
-        "n": 3338
+        "n": 3339
       },
       {
         "regime": "Risk-Off-Stable",
@@ -74,10 +74,10 @@
     "63": [
       {
         "regime": "Risk-On",
-        "mean": 1.48,
-        "median": 2.92,
+        "mean": 1.47,
+        "median": 2.91,
         "hit_rate": 66.5,
-        "n": 3296
+        "n": 3297
       },
       {
         "regime": "Risk-Off-Stable",
@@ -109,7 +109,7 @@
         "mean": 0.23,
         "median": 0.35,
         "hit_rate": 59.7,
-        "n": 5760
+        "n": 5759
       },
       {
         "regime": "bear",
@@ -123,7 +123,7 @@
         "mean": -0.01,
         "median": 0.22,
         "hit_rate": 54.1,
-        "n": 662
+        "n": 663
       },
       {
         "regime": "bull_high_vol",
@@ -142,9 +142,9 @@
       {
         "regime": "bear_high_vol",
         "mean": 0.4,
-        "median": 0.56,
-        "hit_rate": 56.0,
-        "n": 805
+        "median": 0.57,
+        "hit_rate": 56.1,
+        "n": 806
       }
     ],
     "21": [
@@ -164,10 +164,10 @@
       },
       {
         "regime": "range",
-        "mean": 0.35,
+        "mean": 0.36,
         "median": 1.32,
-        "hit_rate": 58.4,
-        "n": 657
+        "hit_rate": 58.5,
+        "n": 658
       },
       {
         "regime": "bull_high_vol",
@@ -208,10 +208,10 @@
       },
       {
         "regime": "range",
-        "mean": 3.59,
-        "median": 4.53,
-        "hit_rate": 71.2,
-        "n": 657
+        "mean": 3.6,
+        "median": 4.54,
+        "hit_rate": 71.3,
+        "n": 658
       },
       {
         "regime": "bull_high_vol",
