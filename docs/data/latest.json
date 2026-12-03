@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-02",
-  "generated_at": "2026-12-02T22:36:36Z",
-  "spy_close": 738.86,
+  "as_of": "2026-12-03",
+  "generated_at": "2026-12-03T22:36:25Z",
+  "spy_close": 739.18,
   "data_freshness": {
-    "last_bar": "2026-12-02",
+    "last_bar": "2026-12-03",
     "days_since_last_bar": 0,
     "tickers_loaded": 21
   },
   "rule_based": {
     "regime": "bear",
     "direction": "Risk-Off",
-    "confidence": 0.773,
+    "confidence": 0.77,
     "trend": "down",
     "ema_stack": "mixed",
     "vol": "normal",
-    "atr_percent": 1.84,
+    "atr_percent": 1.78,
     "chop": "trending",
     "adx": 24.6
   },
