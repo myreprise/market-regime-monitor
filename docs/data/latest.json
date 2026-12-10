@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-09",
-  "generated_at": "2026-12-09T22:34:03Z",
-  "spy_close": 724.75,
+  "as_of": "2026-12-10",
+  "generated_at": "2026-12-10T22:34:12Z",
+  "spy_close": 703.5,
   "data_freshness": {
-    "last_bar": "2026-12-09",
+    "last_bar": "2026-12-10",
     "days_since_last_bar": 0,
     "tickers_loaded": 21
   },
@@ -14,19 +14,19 @@
     "trend": "down",
     "ema_stack": "mixed",
     "vol": "normal",
-    "atr_percent": 1.72,
+    "atr_percent": 1.88,
     "chop": "trending",
-    "adx": 27.0
+    "adx": 28.2
   },
   "hmm": {
     "regime": "Risk-Off-Stable",
-    "confidence": 0.992,
+    "confidence": 1.0,
     "transition_risk": "Low",
     "probabilities": {
-      "Risk-On": 0.8,
+      "Risk-On": 0.0,
       "Risk-On-Retreat": 0.0,
       "Risk-Off": 0.0,
-      "Risk-Off-Stable": 99.2
+      "Risk-Off-Stable": 100.0
     }
   },
   "agreement": false
