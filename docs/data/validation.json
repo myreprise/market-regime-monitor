@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-22",
-  "generated_at": "2026-12-22T22:33:42Z",
+  "as_of": "2026-12-23",
+  "generated_at": "2026-12-23T22:33:30Z",
   "horizons": [
     5,
     21,
@@ -8,7 +8,7 @@
   ],
   "range": {
     "start": "1998-12-22",
-    "end": "2026-12-22"
+    "end": "2026-12-23"
   },
   "hmm": {
     "5": [
@@ -24,7 +24,7 @@
         "mean": 0.43,
         "median": 0.58,
         "hit_rate": 59.6,
-        "n": 844
+        "n": 845
       },
       {
         "regime": "Risk-Off",
@@ -54,7 +54,7 @@
         "mean": 2.3,
         "median": 2.7,
         "hit_rate": 73.9,
-        "n": 831
+        "n": 832
       },
       {
         "regime": "Risk-Off",
@@ -75,9 +75,9 @@
       {
         "regime": "Risk-On",
         "mean": 1.44,
-        "median": 2.88,
+        "median": 2.87,
         "hit_rate": 66.2,
-        "n": 3311
+        "n": 3312
       },
       {
         "regime": "Risk-Off-Stable",
@@ -113,10 +113,10 @@
       },
       {
         "regime": "bear",
-        "mean": 0.2,
-        "median": 0.46,
-        "hit_rate": 58.0,
-        "n": 872
+        "mean": 0.21,
+        "median": 0.47,
+        "hit_rate": 58.1,
+        "n": 873
       },
       {
         "regime": "range",
@@ -187,8 +187,8 @@
         "regime": "bear_high_vol",
         "mean": 1.65,
         "median": 2.59,
-        "hit_rate": 65.0,
-        "n": 804
+        "hit_rate": 65.1,
+        "n": 805
       }
     ],
     "63": [
@@ -197,7 +197,7 @@
         "mean": 2.64,
         "median": 3.46,
         "hit_rate": 73.2,
-        "n": 5731
+        "n": 5732
       },
       {
         "regime": "bear",
