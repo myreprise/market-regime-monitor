@@ -1,10 +1,10 @@
 {
   "as_of": "2026-12-24",
-  "generated_at": "2026-12-24T22:33:25Z",
+  "generated_at": "2026-12-25T22:33:26Z",
   "spy_close": 740.23,
   "data_freshness": {
     "last_bar": "2026-12-24",
-    "days_since_last_bar": 0,
+    "days_since_last_bar": 1,
     "tickers_loaded": 21
   },
   "rule_based": {
